@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   clustersecret-operator:
   - apiVersion: v2
+    appVersion: v0.3.100
+    created: "2026-12-07T07:24:23.129400919Z"
+    description: A Helm chart for https://github.com/sap/clustersecret-operator
+    digest: 84505f67e5fdd0f06517286c0e4b3f7c17d014de3ece89de5b627309f5093cd1
+    name: clustersecret-operator
+    type: application
+    urls:
+    - https://github.com/SAP/clustersecret-operator-helm/releases/download/0.3.102/clustersecret-operator-0.3.102.tgz
+    version: 0.3.102
+  - apiVersion: v2
     appVersion: v0.3.99
     created: "2026-11-28T15:01:41.820006601Z"
     description: A Helm chart for https://github.com/sap/clustersecret-operator
@@ -1021,4 +1031,4 @@ entries:
     urls:
     - https://github.com/SAP/clustersecret-operator-helm/releases/download/0.3.0/clustersecret-operator-0.3.0.tgz
     version: 0.3.0
-generated: "2026-11-28T15:01:41.819395495Z"
+generated: "2026-12-07T07:24:23.128837897Z"
